@@ -1,2 +1,13 @@
 # my-portfolio
 A modern web application built with React, Tailwind CSS, and JavaScript. This project demonstrates responsive design, clean UI, and reusable components.
+
+## Initialize and push to GitHub
+
+```bash
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/username/repo-name.git
+git push -u origin main
+```
