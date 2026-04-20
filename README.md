@@ -3,6 +3,8 @@ A modern web application built with React, Tailwind CSS, and JavaScript. This pr
 
 ## Initialize and push to GitHub
 
+Create an empty repository on GitHub first, then run:
+
 ```bash
 git init
 git add .
